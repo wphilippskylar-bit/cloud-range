@@ -1,0 +1,24 @@
+{
+ "track": "aws",
+ "objectives": {
+  "1.1": "value proposition;global infrastructure;speed of deployment;global reach;high availability;elasticity;agility",
+  "1.2": "Well-Architected Framework;operational excellence;security;reliability;performance efficiency;cost optimization;sustainability",
+  "1.3": "Cloud Adoption Framework;cloud adoption;reduced business risk;ESG;increased revenue;increased operational efficiency;migration strategies;database replication;Snowball;Prescriptive Guidance",
+  "1.4": "cloud economics;fixed cost;variable cost;on-premises;licensing;Bring Your Own License;licence-included;rightsizing;automation;economies of scale;cost savings",
+  "2.1": "shared responsibility;customer;AWS responsibilities;shared controls;Amazon RDS;AWS Lambda;Amazon EC2",
+  "2.2": "compliance;governance;AWS Artifact;geographic;industry;encryption in transit;encryption at rest;Amazon Inspector;AWS Security Hub;Amazon GuardDuty;AWS Shield;Amazon CloudWatch;AWS CloudTrail;AWS Config;access reports;logs",
+  "2.3": "IAM;root user;least privilege;IAM Identity Center;access keys;password policy;Secrets Manager;Systems Manager;MFA;cross-account;groups;managed policies;federated",
+  "2.4": "AWS WAF;Firewall Manager;AWS Shield;GuardDuty;AWS Marketplace;Knowledge Center;Security Center;Security Blog;Trusted Advisor",
+  "3.1": "APIs;SDKs;CLI;Management Console;infrastructure as code;one-time;repeatable;deployment models;cloud;hybrid;on-premises",
+  "3.2": "Regions;Availability Zones;edge locations;high availability;multiple Regions;single points of failure;disaster recovery;business continuity;low latency;data sovereignty",
+  "3.3": "EC2;compute optimized;storage optimized;Amazon ECS;Amazon EKS;AWS Fargate;Lambda;Auto Scaling;load balancer",
+  "3.4": "EC2;managed databases;relational;Amazon RDS;Amazon Aurora;NoSQL;DynamoDB;ElastiCache;AWS DMS;AWS SCT;migration",
+  "3.5": "VPC;subnets;gateway;network ACLs;security groups;Amazon Inspector;Route 53;VPN;Direct Connect",
+  "3.6": "object storage;S3 storage classes;Amazon EBS;instance store;Amazon EFS;Amazon FSx;Storage Gateway;cached file system;lifecycle policies;AWS Backup",
+  "3.7": "SageMaker AI;Amazon Lex;analytics;Amazon Athena;Amazon Kinesis;AWS Glue;Amazon Quick",
+  "3.8": "EventBridge;Amazon SNS;Amazon SQS;Amazon Connect;Amazon SES;AWS Support;CodeBuild;CodePipeline;X-Ray;AppStream 2.0;Amazon WorkSpaces;WorkSpaces Secure Browser;AWS Amplify;IoT Core;notifications;business application",
+  "4.1": "On-Demand;Reserved Instances;Spot;Savings Plans;Dedicated Hosts;Dedicated Instances;Capacity Reservations;flexibility;AWS Organizations;data transfer;storage",
+  "4.2": "billing;pricing;AWS Organizations;cost allocation tags;AWS Budgets;Cost Explorer;Pricing Calculator;consolidated billing;Cost and Usage Report",
+  "4.3": "documentation;whitepapers;blogs;Prescriptive Guidance;Knowledge Center;re:Post;Basic Support;Business Support+;Enterprise Support;Unified Operations;Support Center;Trusted Advisor;Health Dashboard;Health API;Trust and Safety;Partner Network;independent software vendors;system integrators;training and certification;AWS Marketplace;cost management;governance;entitlement;Professional Services;solutions architects"
+ }
+}
